@@ -32,6 +32,11 @@ Left: a TikTok ad shot on a phone. Right: an AI remake with another product. rea
 
 </div>
 
+> **한국어 안내**
+> 이 저장소는 [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video)의 포크입니다. 영상을 샷 단위로 나눠 실사·AI 생성·코드 제작 여부를 분석하고, 결과를 리포트와 `VIDEO.md`로 정리하는 도구입니다.
+>
+> [한국어 README](i18n/README_ko.md) · [사용 흐름](docs/en/workflow.md) · [CLI 안내](docs/en/cli.md)
+
 ## Quick start
 
 rea-video is built for AI agents. In Claude Code, Codex or any agent that can run commands, say:
